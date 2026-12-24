@@ -1,0 +1,95 @@
+# ==========================================
+# СЕССИИ, КЛЮЧИ И ПРИВАТНЫЕ ДАННЫЕ (КРИТИЧНО)
+# ==========================================
+.env
+.env.*
+!.env.example
+*.session
+*.session-journal
+tdata/
+sessions/
+accounts/
+proxies.txt
+numbers.txt
+secrets/
+*.pem
+*.key
+
+# Папка для закрытых модулей/плагинов (если захочешь открыть репо)
+private_plugins/
+*_private.py
+
+# ==========================================
+# PYTHON И ОКРУЖЕНИЯ
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Виртуальные окружения
+.venv/
+venv/
+ENV/
+env/
+.poetry/
+uv.lock
+
+# ==========================================
+# БАЗЫ ДАННЫХ, ЛОГИ И КЭШ
+# ==========================================
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+logs/
+*.log
+temp/
+tmp/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# ==========================================
+# БРАУЗЕРЫ И СКРИНШОТЫ (Playwright / Selenium / ADB)
+# ==========================================
+screenshots/
+traces/
+browser_profiles/
+*.png
+!docs/*.png
+
+# ==========================================
+# DOCKER И ИНФРАСТРУКТУРА
+# ==========================================
+docker-compose.override.yml
+.docker/
+
+# ==========================================
+# IDE И ОС
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
